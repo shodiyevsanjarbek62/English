@@ -1,0 +1,455 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduQuest English — Video Lesson 1.1</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-purple': '#5B21B6',
+        'brand-purple-deep': '#3F008D',
+        'brand-purple-soft': '#EBDDFF',
+        'brand-navy': '#111C2D',
+        'brand-navy-elevated': '#1F2A3C',
+        'brand-blue': '#1D4ED8',
+        'brand-blue-soft': '#DCE1FF',
+        'brand-green': '#006C4A',
+        'brand-green-bright': '#00885F',
+        'brand-green-soft': '#BEFFDC',
+        'streak-amber': '#B45309',
+        'streak-amber-soft': '#FEF3C7',
+        'xp-gold': '#D97706',
+        'light-primary': '#420093',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#5B21B6',
+        'light-on-primary-container': '#EBDDFF',
+        'light-secondary': '#1D4ED8',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DCE1FF',
+        'light-on-secondary-container': '#001551',
+        'light-tertiary': '#005137',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#BEFFDC',
+        'light-on-tertiary-container': '#002114',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9F9FF',
+        'light-on-background': '#111C2D',
+        'light-surface': '#F9F9FF',
+        'light-surface-dim': '#CFDAF2',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F3FF',
+        'light-surface-container': '#E7EEFF',
+        'light-surface-container-high': '#DEE8FF',
+        'light-surface-container-highest': '#D8E3FB',
+        'light-on-surface': '#111C2D',
+        'light-surface-variant': '#E8DFF2',
+        'light-on-surface-variant': '#4A4453',
+        'light-outline': '#7B7485',
+        'light-outline-variant': '#CCC3D6',
+        'light-inverse-surface': '#263143',
+        'light-inverse-on-surface': '#ECF1FF',
+        'light-inverse-primary': '#D3BBFF',
+        'light-shadow': '#111C2D',
+        'light-scrim': '#000000',
+        'dark-primary': '#D3BBFF',
+        'dark-on-primary': '#3F008D',
+        'dark-primary-container': '#5B21B6',
+        'dark-on-primary-container': '#EBDDFF',
+        'dark-secondary': '#B7C4FF',
+        'dark-on-secondary': '#002682',
+        'dark-secondary-container': '#0040CB',
+        'dark-on-secondary-container': '#DCE1FF',
+        'dark-tertiary': '#68DBA9',
+        'dark-on-tertiary': '#003825',
+        'dark-tertiary-container': '#005439',
+        'dark-on-tertiary-container': '#BEFFDC',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#081425',
+        'dark-on-background': '#D8E3FB',
+        'dark-surface': '#081425',
+        'dark-surface-dim': '#081425',
+        'dark-surface-bright': '#2F3A4C',
+        'dark-surface-container-lowest': '#040E1F',
+        'dark-surface-container-low': '#111C2D',
+        'dark-surface-container': '#152031',
+        'dark-surface-container-high': '#1F2A3C',
+        'dark-surface-container-highest': '#2A3548',
+        'dark-on-surface': '#D8E3FB',
+        'dark-surface-variant': '#4A4453',
+        'dark-on-surface-variant': '#CCC3D6',
+        'dark-outline': '#958E9F',
+        'dark-outline-variant': '#4A4453',
+        'dark-inverse-surface': '#D8E3FB',
+        'dark-inverse-on-surface': '#263143',
+        'dark-inverse-primary': '#713DCC',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '14px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '20px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '400' }],
+        'title-md': ['17px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-sm': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'press': '100ms',
+        'card-hover': '200ms',
+        'node-pulse': '2200ms',
+      },
+      transitionDelay: {
+        'press': '0ms',
+        'card-hover': '0ms',
+        'node-pulse': '0ms',
+      },
+      transitionTimingFunction: {
+        'press': 'ease-out',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'node-pulse': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .lesson-hero-glow {
+      background-image:
+        radial-gradient(circle at 88% 15%, rgba(29, 78, 216, 0.35) 0%, transparent 50%),
+        radial-gradient(circle at 10% 88%, rgba(0, 136, 95, 0.22) 0%, transparent 48%),
+        linear-gradient(135deg, #111C2D 0%, #263143 45%, #3F008D 100%);
+    }
+    @keyframes spin-slow {
+      to { transform: rotate(360deg); }
+    }
+    @keyframes celebrate-pop {
+      0% { transform: scale(0.85); opacity: 0.7; }
+      55% { transform: scale(1.12); opacity: 1; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+    .animate-spin-slow {
+      animation: spin-slow 1100ms linear infinite;
+    }
+    .animate-celebrate {
+      animation: celebrate-pop 380ms cubic-bezier(0.2, 0, 0, 1) forwards;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .animate-spin-slow, .animate-celebrate { animation: none; }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto bg-light-surface flex flex-col relative pb-gutter-xl" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Contextual Top Header -->
+    <header class="sticky top-0 z-20 bg-light-surface/95 border-b border-light-outline-variant px-page-margin py-gutter-sm flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../unit-learning-path/UnitLearningPath.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Back to Unit 1 Learning Path" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant shadow-sm hover:bg-light-surface-container-low active:translate-y-0.5 transition-transform duration-press ease-press focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">arrow_back</span>
+        </a>
+        <div>
+          <span class="font-mono text-mono-sm text-brand-purple block leading-none" data-design-text-token="mono-sm">UNIT 1 · LESSON 1.1</span>
+          <span class="font-headline text-title-md text-light-on-surface block" data-design-text-token="title-md">Video Lesson</span>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-gutter-sm">
+        <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" aria-label="7 day streak" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-streak-amber-soft text-streak-amber font-mono tabular-nums">
+          <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">local_fire_department</span>
+          <span class="text-label-sm" data-design-text-token="label-sm">7d</span>
+        </span>
+        <span data-component-id="badge-numeric-xp" data-component-type="badge" data-component-variant="numeric" role="status" aria-label="1,240 XP" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-brand-purple-soft text-brand-purple-deep font-mono tabular-nums">
+          <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">bolt</span>
+          <span class="text-label-sm" data-design-text-token="label-sm">1,240 XP</span>
+        </span>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin pt-gutter-lg flex flex-col gap-gutter-xl">
+
+      <!-- Lesson Information Card -->
+      <section aria-label="Lesson Information">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="lesson-hero-glow rounded-xl text-light-on-primary p-gutter-lg shadow-lg flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-brand-blue text-light-on-secondary font-mono text-label-sm" data-design-text-token="label-sm">
+              Step 1 of 3 · Video
+            </span>
+            <span class="font-mono text-mono-sm text-brand-green-soft tabular-nums" data-design-text-token="mono-sm">33%</span>
+          </div>
+
+          <h1 class="font-display text-display-lg-mobile text-light-on-primary text-balance" data-design-text-token="display-lg-mobile">
+            On business or on holiday?
+          </h1>
+
+          <p class="font-body text-body-md text-brand-purple-soft text-pretty" data-design-text-token="body-md">
+            Learn to ask and answer why someone is traveling.
+          </p>
+
+          <div class="w-full h-2.5 rounded-full bg-brand-navy/80 overflow-hidden mt-gutter-xs" role="progressbar" aria-valuenow="33" aria-valuemin="0" aria-valuemax="100" aria-label="Lesson progress 33 percent">
+            <div class="h-full w-1/3 rounded-full bg-brand-green-bright"></div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Embedded Video Player Section -->
+      <section aria-label="Video Player" class="flex flex-col gap-gutter-sm">
+        <div class="rounded-xl bg-brand-navy border border-brand-navy-elevated shadow-xl overflow-hidden flex flex-col">
+
+          <!-- Video Stage (16:9) -->
+          <div id="video-stage" class="relative w-full aspect-video bg-brand-navy overflow-hidden">
+
+            <!-- Ready / Playing Thumbnail View -->
+            <div id="state-ready" class="relative w-full h-full">
+              <img src="images/image_1.png" alt="Two travelers greeting each other at a bright modern airport lounge" class="w-full h-full object-cover">
+              <div class="absolute inset-0 bg-brand-navy/40 flex flex-col items-center justify-center gap-gutter-sm">
+                <button id="center-play-btn" type="button" onclick="togglePlay()" aria-label="Play lesson video" class="w-16 h-16 rounded-full bg-brand-purple text-light-on-primary border-b-4 border-brand-purple-deep ring-4 ring-brand-purple-soft/80 shadow-xl flex items-center justify-center hover:bg-light-primary active:translate-y-0.5 transition-transform duration-press ease-press focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue-soft">
+                  <span id="center-play-icon" class="material-symbols-outlined text-display-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">play_arrow</span>
+                </button>
+              </div>
+
+              <!-- Top-left YouTube Source Pill -->
+              <div class="absolute top-3 left-3 inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-brand-navy/85 text-light-on-primary border border-brand-navy-elevated">
+                <span class="material-symbols-outlined text-body-md text-brand-purple-soft" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">smart_display</span>
+                <span class="font-mono text-label-sm" data-design-text-token="label-sm">YouTube</span>
+              </div>
+
+              <!-- Bottom-right Duration Pill -->
+              <div class="absolute bottom-3 right-3 px-gutter-sm py-gutter-xs rounded-sm bg-brand-navy/85 text-light-on-primary font-mono text-label-sm tabular-nums" data-design-text-token="label-sm">
+                3:20
+              </div>
+            </div>
+
+            <!-- Loading State View -->
+            <div id="state-loading" hidden class="w-full h-full bg-brand-navy flex flex-col items-center justify-center gap-gutter-sm p-gutter-lg text-center">
+              <div class="w-12 h-12 rounded-full border-4 border-brand-navy-elevated border-t-brand-purple-soft animate-spin-slow" aria-hidden="true"></div>
+              <p class="font-body text-title-sm text-light-on-primary" data-design-text-token="title-sm">Loading video...</p>
+            </div>
+
+            <!-- Unavailable Video State View -->
+            <div id="state-unavailable" hidden class="w-full h-full bg-brand-navy flex flex-col items-center justify-center gap-gutter-sm p-gutter-lg text-center">
+              <div class="w-12 h-12 rounded-full bg-brand-navy-elevated text-brand-purple-soft flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">videocam_off</span>
+              </div>
+              <p class="font-body text-title-sm text-light-on-primary" data-design-text-token="title-sm">Video unavailable</p>
+              <button type="button" onclick="setPlayerState(&#39;ready&#39;)" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-lg bg-brand-purple text-light-on-primary font-label text-label-sm border-b-2 border-brand-purple-deep active:translate-y-0.5 transition-transform duration-press ease-press">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">refresh</span>
+                <span data-design-text-token="label-sm">Retry</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Video Progress & Playback Controls Bar -->
+          <div class="bg-brand-navy-elevated px-gutter-md py-gutter-sm flex flex-col gap-gutter-sm">
+            <!-- Interactive Progress Scrubber -->
+            <div class="flex items-center gap-gutter-sm">
+              <span id="time-current" class="font-mono text-label-sm text-brand-blue-soft tabular-nums shrink-0" data-design-text-token="label-sm">0:00</span>
+              <button type="button" onclick="scrubProgress()" aria-label="Video progress bar, tap to advance" class="flex-1 h-2.5 rounded-full bg-brand-navy overflow-hidden flex items-center cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue-soft">
+                <span id="video-progress-fill" class="block h-full w-0 rounded-full bg-brand-green-bright"></span>
+              </button>
+              <span class="font-mono text-label-sm text-brand-purple-soft tabular-nums shrink-0" data-design-text-token="label-sm">3:20</span>
+            </div>
+
+            <!-- Playback Controls Row -->
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-xs">
+                <button type="button" onclick="togglePlay()" aria-label="Play or pause video" class="inline-flex items-center justify-center w-11 h-11 rounded-lg bg-brand-navy text-light-on-primary hover:bg-brand-purple focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue-soft">
+                  <span id="bar-play-icon" class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">play_arrow</span>
+                </button>
+                <button type="button" onclick="scrubProgress()" aria-label="Skip forward" class="inline-flex items-center justify-center w-11 h-11 rounded-lg bg-brand-navy text-brand-blue-soft hover:text-light-on-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue-soft">
+                  <span class="material-symbols-outlined text-headline-md" aria-hidden="true">forward_10</span>
+                </button>
+              </div>
+
+              <div class="flex items-center gap-gutter-xs">
+                <button id="speed-btn" type="button" onclick="cycleSpeed()" aria-label="Playback speed" class="inline-flex items-center justify-center min-h-11 px-gutter-sm rounded-lg bg-brand-navy text-brand-purple-soft font-mono text-label-sm hover:text-light-on-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue-soft">
+                  <span id="speed-label" data-design-text-token="label-sm">1x</span>
+                </button>
+                <button type="button" onclick="toggleFullscreen()" aria-label="Toggle fullscreen" class="inline-flex items-center justify-center w-11 h-11 rounded-lg bg-brand-navy text-brand-blue-soft hover:text-light-on-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue-soft">
+                  <span class="material-symbols-outlined text-headline-md" aria-hidden="true">fullscreen</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- After-Video Completion & Continue Section -->
+      <section id="after-video-card" aria-label="Next Step" class="mt-auto rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <span id="completion-icon-wrap" class="w-9 h-9 rounded-full bg-light-surface-container-high text-light-on-surface-variant flex items-center justify-center shrink-0">
+              <span id="completion-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">lock</span>
+            </span>
+            <span id="completion-text" class="font-body text-title-sm text-light-on-surface" data-design-text-token="title-sm">
+              Watch 80% to unlock
+            </span>
+          </div>
+          <span id="completion-pct" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">
+            0%
+          </span>
+        </div>
+
+        <button id="continue-vocab-btn" type="button" disabled data-component-id="button-primary-disabled" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-12 px-gutter-xl py-gutter-sm rounded-lg bg-light-surface-container-high text-light-on-surface-variant border-b-4 border-light-outline-variant cursor-not-allowed">
+          <span id="continue-btn-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">lock</span>
+          <span class="font-body text-label-lg" data-design-text-token="label-lg">Continue to Vocabulary</span>
+        </button>
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    let isPlaying = false;
+    let progress = 0;
+    let speedIndex = 1;
+    const speeds = ['0.75x', '1x', '1.25x', '1.5x'];
+    let timerId = null;
+    let hasUnlocked = false;
+
+    function formatTime(pct) {
+      const totalSec = Math.round((pct / 100) * 200);
+      const m = Math.floor(totalSec / 60);
+      const s = totalSec % 60;
+      return m + ':' + (s < 10 ? '0' : '') + s;
+    }
+
+    function updateProgressUI() {
+      const fill = document.getElementById('video-progress-fill');
+      fill.style.width = progress + '%';
+      document.getElementById('time-current').textContent = formatTime(progress);
+      document.getElementById('completion-pct').textContent = progress + '%';
+
+      if (progress >= 80 && !hasUnlocked) {
+        hasUnlocked = true;
+        const card = document.getElementById('after-video-card');
+        card.className = 'mt-auto rounded-xl bg-light-surface-container-lowest border-2 border-brand-green p-gutter-lg shadow-md flex flex-col gap-gutter-md';
+
+        const iconWrap = document.getElementById('completion-icon-wrap');
+        iconWrap.className = 'w-9 h-9 rounded-full bg-brand-green-soft text-brand-green flex items-center justify-center shrink-0 animate-celebrate';
+        document.getElementById('completion-icon').textContent = 'check_circle';
+        document.getElementById('completion-icon').style.fontVariationSettings = "'FILL' 1";
+
+        document.getElementById('completion-text').textContent = 'Video completed · Ready for Vocabulary';
+        document.getElementById('completion-text').className = 'font-body text-title-sm text-brand-green';
+        document.getElementById('completion-pct').className = 'font-mono text-mono-sm text-brand-green tabular-nums';
+
+        const btn = document.getElementById('continue-vocab-btn');
+        btn.disabled = false;
+        btn.dataset.componentId = 'button-with-icon';
+        btn.className = 'w-full inline-flex items-center justify-center gap-gutter-sm min-h-12 px-gutter-xl py-gutter-sm rounded-lg bg-brand-green text-light-on-tertiary border-b-4 border-light-tertiary shadow-md hover:bg-light-tertiary active:translate-y-0.5 transition-transform duration-press ease-press animate-celebrate';
+        document.getElementById('continue-btn-icon').textContent = 'arrow_forward';
+      }
+    }
+
+    function togglePlay() {
+      setPlayerState('ready');
+      isPlaying = !isPlaying;
+      const iconName = isPlaying ? 'pause' : 'play_arrow';
+      document.getElementById('center-play-icon').textContent = iconName;
+      document.getElementById('bar-play-icon').textContent = iconName;
+      if (isPlaying) {
+        if (progress >= 100) progress = 0;
+        timerId = setInterval(() => {
+          progress = Math.min(100, progress + 10);
+          updateProgressUI();
+          if (progress >= 100) {
+            isPlaying = false;
+            document.getElementById('center-play-icon').textContent = 'replay';
+            document.getElementById('bar-play-icon').textContent = 'replay';
+            clearInterval(timerId);
+          }
+        }, 600);
+      } else if (timerId) {
+        clearInterval(timerId);
+      }
+    }
+
+    function scrubProgress() {
+      setPlayerState('ready');
+      progress = Math.min(100, progress + 25);
+      updateProgressUI();
+    }
+
+    function cycleSpeed() {
+      speedIndex = (speedIndex + 1) % speeds.length;
+      document.getElementById('speed-label').textContent = speeds[speedIndex];
+    }
+
+    function toggleFullscreen() {
+      const stage = document.getElementById('video-stage');
+      if (!document.fullscreenElement && stage.requestFullscreen) {
+        stage.requestFullscreen().catch(() => {});
+      } else if (document.fullscreenElement && document.exitFullscreen) {
+        document.exitFullscreen().catch(() => {});
+      }
+    }
+
+    function setPlayerState(state) {
+      document.getElementById('state-ready').hidden = state !== 'ready';
+      document.getElementById('state-loading').hidden = state !== 'loading';
+      document.getElementById('state-unavailable').hidden = state !== 'unavailable';
+    }
+  </script>
+
+
+</body></html>

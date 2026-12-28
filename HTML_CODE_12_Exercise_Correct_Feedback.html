@@ -1,0 +1,276 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduQuest English — Correct Feedback</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-purple': '#5B21B6',
+        'brand-purple-deep': '#3F008D',
+        'brand-purple-soft': '#EBDDFF',
+        'brand-navy': '#111C2D',
+        'brand-navy-elevated': '#1F2A3C',
+        'brand-blue': '#1D4ED8',
+        'brand-blue-soft': '#DCE1FF',
+        'brand-green': '#006C4A',
+        'brand-green-bright': '#00885F',
+        'brand-green-soft': '#BEFFDC',
+        'streak-amber': '#B45309',
+        'streak-amber-soft': '#FEF3C7',
+        'xp-gold': '#D97706',
+        'light-primary': '#420093',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#5B21B6',
+        'light-on-primary-container': '#EBDDFF',
+        'light-secondary': '#1D4ED8',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DCE1FF',
+        'light-on-secondary-container': '#001551',
+        'light-tertiary': '#005137',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#BEFFDC',
+        'light-on-tertiary-container': '#002114',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9F9FF',
+        'light-on-background': '#111C2D',
+        'light-surface': '#F9F9FF',
+        'light-surface-dim': '#CFDAF2',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F3FF',
+        'light-surface-container': '#E7EEFF',
+        'light-surface-container-high': '#DEE8FF',
+        'light-surface-container-highest': '#D8E3FB',
+        'light-on-surface': '#111C2D',
+        'light-surface-variant': '#E8DFF2',
+        'light-on-surface-variant': '#4A4453',
+        'light-outline': '#7B7485',
+        'light-outline-variant': '#CCC3D6',
+        'light-inverse-surface': '#263143',
+        'light-inverse-on-surface': '#ECF1FF',
+        'light-inverse-primary': '#D3BBFF',
+        'light-shadow': '#111C2D',
+        'light-scrim': '#000000',
+        'dark-primary': '#D3BBFF',
+        'dark-on-primary': '#3F008D',
+        'dark-primary-container': '#5B21B6',
+        'dark-on-primary-container': '#EBDDFF',
+        'dark-secondary': '#B7C4FF',
+        'dark-on-secondary': '#002682',
+        'dark-secondary-container': '#0040CB',
+        'dark-on-secondary-container': '#DCE1FF',
+        'dark-tertiary': '#68DBA9',
+        'dark-on-tertiary': '#003825',
+        'dark-tertiary-container': '#005439',
+        'dark-on-tertiary-container': '#BEFFDC',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#081425',
+        'dark-on-background': '#D8E3FB',
+        'dark-surface': '#081425',
+        'dark-surface-dim': '#081425',
+        'dark-surface-bright': '#2F3A4C',
+        'dark-surface-container-lowest': '#040E1F',
+        'dark-surface-container-low': '#111C2D',
+        'dark-surface-container': '#152031',
+        'dark-surface-container-high': '#1F2A3C',
+        'dark-surface-container-highest': '#2A3548',
+        'dark-on-surface': '#D8E3FB',
+        'dark-surface-variant': '#4A4453',
+        'dark-on-surface-variant': '#CCC3D6',
+        'dark-outline': '#958E9F',
+        'dark-outline-variant': '#4A4453',
+        'dark-inverse-surface': '#D8E3FB',
+        'dark-inverse-on-surface': '#263143',
+        'dark-inverse-primary': '#713DCC',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '14px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '20px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '400' }],
+        'title-md': ['17px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-sm': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'press': '100ms',
+        'card-hover': '200ms',
+        'node-pulse': '2200ms',
+      },
+      transitionDelay: {
+        'press': '0ms',
+        'card-hover': '0ms',
+        'node-pulse': '0ms',
+      },
+      transitionTimingFunction: {
+        'press': 'ease-out',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'node-pulse': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    @keyframes celebrate-pop {
+      0% { transform: scale(0.92); opacity: 0.75; }
+      55% { transform: scale(1.03); opacity: 1; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+    .animate-celebrate { animation: celebrate-pop 380ms cubic-bezier(0.2, 0, 0, 1) forwards; }
+    @media (prefers-reduced-motion: reduce) { .animate-celebrate { animation: none; } }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto bg-light-surface flex flex-col relative pb-gutter-xl" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Contextual Top Header -->
+    <header class="sticky top-0 z-20 bg-light-surface/95 border-b border-light-outline-variant px-page-margin py-gutter-sm flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../exercise-picture-selection/ExercisePictureSelection.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Back to Exercise" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant shadow-sm hover:bg-light-surface-container-low active:translate-y-0.5 transition-transform duration-press ease-press focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">arrow_back</span>
+        </a>
+        <div>
+          <span class="font-mono text-mono-sm text-brand-purple block leading-none" data-design-text-token="mono-sm">UNIT 1 · LESSON 1.1</span>
+          <span class="font-headline text-title-md text-light-on-surface block" data-design-text-token="title-md">Exercises</span>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-gutter-sm">
+        <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-streak-amber-soft text-streak-amber font-mono tabular-nums" role="status" aria-label="7 day streak">
+          <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">local_fire_department</span>
+          <span class="text-label-sm" data-design-text-token="label-sm">7d</span>
+        </span>
+        <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-brand-green-soft text-brand-green font-mono tabular-nums animate-celebrate" role="status" aria-label="1,295 XP">
+          <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">bolt</span>
+          <span class="text-label-sm" data-design-text-token="label-sm">1,295 XP</span>
+        </span>
+      </div>
+    </header>
+
+    <!-- Main Exercise Content -->
+    <main class="flex-1 px-page-margin pt-gutter-md flex flex-col gap-gutter-lg">
+
+      <!-- Progress Bar -->
+      <section aria-label="Exercise Progress" class="flex flex-col gap-gutter-xs">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-brand-purple-soft text-brand-purple-deep font-body text-label-sm" data-design-text-token="label-sm">
+            Picture Selection
+          </span>
+          <span class="font-mono text-mono-sm text-brand-purple tabular-nums" data-design-text-token="mono-sm">Question 1 of 6</span>
+        </div>
+        <div class="w-full h-2.5 rounded-full bg-light-surface-container-high overflow-hidden" role="progressbar" aria-valuenow="1" aria-valuemin="1" aria-valuemax="6" aria-label="Question 1 of 6">
+          <div class="h-full rounded-full bg-brand-green-bright" style="width: 16.6%;"></div>
+        </div>
+      </section>
+
+      <!-- Question & Selected Correct Option -->
+      <section aria-label="Question" class="flex flex-col gap-gutter-md">
+        <h1 class="font-display text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+          Which word matches this picture?
+        </h1>
+
+        <div class="rounded-xl bg-light-surface-container-lowest p-gutter-sm border border-light-outline-variant shadow-sm">
+          <img src="images/image_1.png" alt="A colorful vacation suitcase with sunglasses, sunhat, and camera" class="w-full aspect-video object-cover rounded-lg">
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-md">
+          <div class="min-h-14 px-gutter-md py-gutter-md rounded-xl bg-brand-green-soft text-brand-green border-2 border-brand-green shadow-sm flex items-center justify-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+            <span class="font-body text-title-md font-semibold" data-design-text-token="title-md">holiday</span>
+          </div>
+          <div class="min-h-14 px-gutter-md py-gutter-md rounded-xl bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant flex items-center justify-center">
+            <span class="font-body text-title-md" data-design-text-token="title-md">passport</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Green Success Feedback Sheet -->
+      <section aria-label="Correct Answer Feedback" class="mt-auto rounded-2xl bg-brand-green-soft border border-brand-green p-gutter-lg shadow-lg flex flex-col gap-gutter-md animate-celebrate">
+        <div class="flex items-start justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-brand-green text-light-on-tertiary shrink-0">
+              <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">celebration</span>
+            </span>
+            <div>
+              <span class="font-headline text-headline-md text-brand-green block" data-design-text-token="headline-md">Awesome!</span>
+              <span class="font-body text-body-md text-light-tertiary block" data-design-text-token="body-md">&#34;holiday&#34; means ta&#39;til / dam olish.</span>
+            </div>
+          </div>
+          <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-brand-green text-light-on-tertiary font-mono text-label-sm shrink-0" data-design-text-token="label-sm">
+            +15 XP
+          </span>
+        </div>
+
+        <a href="../exercise-matching/ExerciseMatching.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-12 px-gutter-xl py-gutter-sm rounded-lg bg-brand-green text-light-on-tertiary border-b-4 border-light-tertiary shadow-md hover:bg-light-tertiary active:translate-y-0.5 active:border-b-2 transition-transform duration-press ease-press focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue">
+          <span class="font-body text-label-lg" data-design-text-token="label-lg">Continue</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+        </a>
+      </section>
+
+    </main>
+
+  </div>
+
+
+</body></html>

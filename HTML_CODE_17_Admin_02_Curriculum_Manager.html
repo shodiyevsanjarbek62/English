@@ -1,0 +1,463 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduQuest English — Curriculum Manager</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-purple': '#5B21B6',
+        'brand-purple-deep': '#3F008D',
+        'brand-purple-soft': '#EBDDFF',
+        'brand-navy': '#111C2D',
+        'brand-navy-elevated': '#1F2A3C',
+        'brand-blue': '#1D4ED8',
+        'brand-blue-soft': '#DCE1FF',
+        'brand-green': '#006C4A',
+        'brand-green-bright': '#00885F',
+        'brand-green-soft': '#BEFFDC',
+        'streak-amber': '#B45309',
+        'streak-amber-soft': '#FEF3C7',
+        'xp-gold': '#D97706',
+        'light-primary': '#420093',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#5B21B6',
+        'light-on-primary-container': '#EBDDFF',
+        'light-secondary': '#1D4ED8',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DCE1FF',
+        'light-on-secondary-container': '#001551',
+        'light-tertiary': '#005137',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#BEFFDC',
+        'light-on-tertiary-container': '#002114',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9F9FF',
+        'light-on-background': '#111C2D',
+        'light-surface': '#F9F9FF',
+        'light-surface-dim': '#CFDAF2',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F3FF',
+        'light-surface-container': '#E7EEFF',
+        'light-surface-container-high': '#DEE8FF',
+        'light-surface-container-highest': '#D8E3FB',
+        'light-on-surface': '#111C2D',
+        'light-surface-variant': '#E8DFF2',
+        'light-on-surface-variant': '#4A4453',
+        'light-outline': '#7B7485',
+        'light-outline-variant': '#CCC3D6',
+        'light-inverse-surface': '#263143',
+        'light-inverse-on-surface': '#ECF1FF',
+        'light-inverse-primary': '#D3BBFF',
+        'light-shadow': '#111C2D',
+        'light-scrim': '#000000',
+        'dark-primary': '#D3BBFF',
+        'dark-on-primary': '#3F008D',
+        'dark-primary-container': '#5B21B6',
+        'dark-on-primary-container': '#EBDDFF',
+        'dark-secondary': '#B7C4FF',
+        'dark-on-secondary': '#002682',
+        'dark-secondary-container': '#0040CB',
+        'dark-on-secondary-container': '#DCE1FF',
+        'dark-tertiary': '#68DBA9',
+        'dark-on-tertiary': '#003825',
+        'dark-tertiary-container': '#005439',
+        'dark-on-tertiary-container': '#BEFFDC',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#081425',
+        'dark-on-background': '#D8E3FB',
+        'dark-surface': '#081425',
+        'dark-surface-dim': '#081425',
+        'dark-surface-bright': '#2F3A4C',
+        'dark-surface-container-lowest': '#040E1F',
+        'dark-surface-container-low': '#111C2D',
+        'dark-surface-container': '#152031',
+        'dark-surface-container-high': '#1F2A3C',
+        'dark-surface-container-highest': '#2A3548',
+        'dark-on-surface': '#D8E3FB',
+        'dark-surface-variant': '#4A4453',
+        'dark-on-surface-variant': '#CCC3D6',
+        'dark-outline': '#958E9F',
+        'dark-outline-variant': '#4A4453',
+        'dark-inverse-surface': '#D8E3FB',
+        'dark-inverse-on-surface': '#263143',
+        'dark-inverse-primary': '#713DCC',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '14px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '20px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '400' }],
+        'title-md': ['17px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-sm': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'press': '100ms',
+        'card-hover': '200ms',
+        'node-pulse': '2200ms',
+      },
+      transitionDelay: {
+        'press': '0ms',
+        'card-hover': '0ms',
+        'node-pulse': '0ms',
+      },
+      transitionTimingFunction: {
+        'press': 'ease-out',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'node-pulse': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] bg-light-surface flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Left Admin Sidebar -->
+    <aside class="w-full lg:w-64 shrink-0 bg-brand-navy text-light-on-primary flex flex-col border-b lg:border-b-0 lg:border-r border-brand-navy-elevated">
+      <div class="px-gutter-lg py-gutter-md flex items-center justify-between lg:justify-start gap-gutter-sm border-b border-brand-navy-elevated">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-9 h-9 rounded-md bg-brand-navy-elevated flex items-center justify-center border border-brand-purple-deep" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <path d="M12 2L14.8 8.2L21 11L14.8 13.8L12 20L9.2 13.8L3 11L9.2 8.2L12 2Z" fill="#D3BBFF"></path>
+              <circle cx="12" cy="11" r="3" fill="#00885F"></circle>
+            </svg>
+          </div>
+          <div>
+            <p class="font-headline text-title-sm font-semibold text-light-on-primary leading-none" data-design-text-token="title-sm">EduQuest</p>
+            <span class="inline-block mt-gutter-xs px-gutter-xs py-0.5 rounded-sm bg-brand-purple text-label-sm font-bold text-light-on-primary uppercase tracking-wider" data-design-text-token="label-sm">ADMIN PANEL</span>
+          </div>
+        </div>
+      </div>
+
+      <nav class="p-gutter-sm lg:p-gutter-md flex flex-row lg:flex-col gap-gutter-xs overflow-x-auto lg:overflow-visible" aria-label="Admin Navigation">
+        <a href="../admin-dashboard/AdminDashboard.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-brand-blue-soft hover:bg-brand-navy-elevated shrink-0 transition-colors">
+          <span class="material-symbols-outlined text-title-md">dashboard</span>
+          <span class="text-label-lg font-bold" data-design-text-token="label-lg">Dashboard</span>
+        </a>
+        <a href="../admin-curriculum/AdminCurriculum.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md bg-brand-purple text-light-on-primary shrink-0 transition-colors">
+          <span class="material-symbols-outlined text-title-md">account_tree</span>
+          <span class="text-label-lg font-bold" data-design-text-token="label-lg">Curriculum</span>
+        </a>
+        <a href="../admin-lesson-builder/AdminLessonBuilder.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-brand-blue-soft hover:bg-brand-navy-elevated shrink-0 transition-colors">
+          <span class="material-symbols-outlined text-title-md">edit_document</span>
+          <span class="text-label-lg font-bold" data-design-text-token="label-lg">Lesson Builder</span>
+        </a>
+        <a href="../admin-video-manager/AdminVideoManager.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-brand-blue-soft hover:bg-brand-navy-elevated shrink-0 transition-colors">
+          <span class="material-symbols-outlined text-title-md">smart_display</span>
+          <span class="text-label-lg font-bold" data-design-text-token="label-lg">Video Manager</span>
+        </a>
+        <a href="../admin-vocabulary-builder/AdminVocabularyBuilder.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-brand-blue-soft hover:bg-brand-navy-elevated shrink-0 transition-colors">
+          <span class="material-symbols-outlined text-title-md">translate</span>
+          <span class="text-label-lg font-bold" data-design-text-token="label-lg">Vocabulary</span>
+        </a>
+        <a href="../admin-exercise-builder/AdminExerciseBuilder.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-brand-blue-soft hover:bg-brand-navy-elevated shrink-0 transition-colors">
+          <span class="material-symbols-outlined text-title-md">quiz</span>
+          <span class="text-label-lg font-bold" data-design-text-token="label-lg">Exercises</span>
+        </a>
+        <a href="../admin-assessment-settings/AdminAssessmentSettings.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-brand-blue-soft hover:bg-brand-navy-elevated shrink-0 transition-colors">
+          <span class="material-symbols-outlined text-title-md">rule</span>
+          <span class="text-label-lg font-bold" data-design-text-token="label-lg">Assessment</span>
+        </a>
+        <a href="../admin-publishing-workflow/AdminPublishingWorkflow.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-brand-blue-soft hover:bg-brand-navy-elevated shrink-0 transition-colors">
+          <span class="material-symbols-outlined text-title-md">rocket_launch</span>
+          <span class="text-label-lg font-bold" data-design-text-token="label-lg">Publishing</span>
+        </a>
+      </nav>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="sticky top-0 z-20 bg-light-surface/95 backdrop-blur border-b border-light-outline-variant px-gutter-lg py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <h1 class="font-headline text-headline-md font-normal text-light-on-surface" data-design-text-token="headline-md">Curriculum Manager</h1>
+          <span class="px-gutter-sm py-gutter-xs rounded-full bg-brand-purple-soft text-light-primary text-label-sm font-bold" data-design-text-token="label-sm">CEFR A1–C1</span>
+        </div>
+        <div class="flex items-center gap-gutter-sm">
+          <button type="button" onclick="addUnit()" class="px-gutter-md py-gutter-sm rounded-md bg-brand-purple border border-brand-purple-deep border-b-4 text-light-on-primary text-label-lg font-bold active:translate-y-0.5 active:border-b-2 transition-all duration-press ease-press flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-sm">add</span>
+            <span data-design-text-token="label-lg">New Unit</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="p-gutter-lg lg:p-gutter-xl space-y-gutter-lg max-w-6xl w-full mx-auto">
+
+        <!-- CEFR Level Tabs -->
+        <section class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <div class="flex flex-wrap items-center gap-gutter-sm" role="tablist" aria-label="CEFR Levels">
+            <button type="button" onclick="selectLevel(&#39;A1&#39;, this)" class="level-tab px-gutter-lg py-gutter-sm rounded-full bg-brand-navy text-light-on-primary text-label-lg font-bold transition-colors" data-design-text-token="label-lg">A1 Beginner</button>
+            <button type="button" onclick="selectLevel(&#39;A2&#39;, this)" class="level-tab px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface text-label-lg font-bold hover:bg-light-surface-container-low transition-colors" data-design-text-token="label-lg">A2 Elementary</button>
+            <button type="button" onclick="selectLevel(&#39;B1&#39;, this)" class="level-tab px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface text-label-lg font-bold hover:bg-light-surface-container-low transition-colors" data-design-text-token="label-lg">B1 Intermediate</button>
+            <button type="button" onclick="selectLevel(&#39;B2&#39;, this)" class="level-tab px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface text-label-lg font-bold hover:bg-light-surface-container-low transition-colors" data-design-text-token="label-lg">B2 Upper-Int</button>
+            <button type="button" onclick="selectLevel(&#39;C1&#39;, this)" class="level-tab px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface text-label-lg font-bold hover:bg-light-surface-container-low transition-colors" data-design-text-token="label-lg">C1 Advanced</button>
+          </div>
+          <p id="level-summary" class="text-body-sm font-medium text-light-on-surface-variant" data-design-text-token="body-sm">Showing 2 Units · 5 Lessons in A1 Beginner</p>
+        </section>
+
+        <!-- Units List -->
+        <section id="units-container" class="space-y-gutter-lg">
+
+          <!-- Unit 1 Card -->
+          <article class="bg-light-surface-container-lowest rounded-xl border border-light-outline-variant overflow-hidden">
+            <div class="p-gutter-lg bg-light-surface-container-low border-b border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-light-on-surface-variant cursor-grab">drag_indicator</span>
+                <div>
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="px-gutter-sm py-gutter-xs rounded-sm bg-brand-blue-soft text-light-on-secondary-container font-mono text-mono-sm font-bold" data-design-text-token="mono-sm">UNIT 1</span>
+                    <h2 class="text-title-md font-bold text-light-on-surface" data-design-text-token="title-md">First Meetings &amp; Travel</h2>
+                  </div>
+                  <p class="text-body-sm font-medium text-light-on-surface-variant mt-gutter-xs" data-design-text-token="body-sm">3 Lessons · 2 Published · 1 Draft</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-gutter-xs">
+                <button type="button" onclick="moveUnit(this, -1)" class="p-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-high" title="Move Unit Up">
+                  <span class="material-symbols-outlined text-title-sm">arrow_upward</span>
+                </button>
+                <button type="button" onclick="moveUnit(this, 1)" class="p-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-high" title="Move Unit Down">
+                  <span class="material-symbols-outlined text-title-sm">arrow_downward</span>
+                </button>
+                <button type="button" onclick="duplicateUnit(this)" class="px-gutter-sm py-gutter-xs rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-label-sm font-bold text-light-on-surface hover:bg-light-surface-container-high" data-design-text-token="label-sm">Duplicate</button>
+                <button type="button" onclick="archiveItem(this)" class="px-gutter-sm py-gutter-xs rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-label-sm font-bold text-light-error hover:bg-light-error-container" data-design-text-token="label-sm">Archive</button>
+              </div>
+            </div>
+
+            <!-- Lessons inside Unit 1 -->
+            <div class="divide-y divide-light-outline-variant">
+              <div class="px-gutter-lg py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md hover:bg-light-surface-container-low/40">
+                <div class="flex items-center gap-gutter-md">
+                  <span class="material-symbols-outlined text-light-on-surface-variant">drag_indicator</span>
+                  <div class="w-9 h-9 rounded-md bg-brand-purple-soft text-brand-purple flex items-center justify-center">
+                    <span class="material-symbols-outlined text-title-sm">smart_display</span>
+                  </div>
+                  <div>
+                    <p class="text-title-sm font-semibold text-light-on-surface" data-design-text-token="title-sm">Lesson 1.1 · On business or on holiday?</p>
+                    <p class="text-body-sm font-medium text-light-on-surface-variant" data-design-text-token="body-sm">Video Lesson · 8 Vocabulary Words · 6 Exercises</p>
+                  </div>
+                </div>
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="px-gutter-sm py-gutter-xs rounded-full bg-brand-green-soft text-light-tertiary text-label-sm font-bold" data-design-text-token="label-sm">Published</span>
+                  <a href="../admin-lesson-builder/AdminLessonBuilder.html" class="px-gutter-sm py-gutter-xs rounded-md bg-light-surface-container-low border border-light-outline-variant text-label-sm font-bold text-brand-purple hover:bg-brand-purple-soft" data-design-text-token="label-sm">Edit</a>
+                  <button type="button" onclick="duplicateLesson(this)" class="px-gutter-sm py-gutter-xs rounded-md bg-light-surface-container-low border border-light-outline-variant text-label-sm font-bold text-light-on-surface" data-design-text-token="label-sm">Duplicate</button>
+                </div>
+              </div>
+
+              <div class="px-gutter-lg py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md hover:bg-light-surface-container-low/40">
+                <div class="flex items-center gap-gutter-md">
+                  <span class="material-symbols-outlined text-light-on-surface-variant">drag_indicator</span>
+                  <div class="w-9 h-9 rounded-md bg-brand-blue-soft text-brand-blue flex items-center justify-center">
+                    <span class="material-symbols-outlined text-title-sm">quiz</span>
+                  </div>
+                  <div>
+                    <p class="text-title-sm font-semibold text-light-on-surface" data-design-text-token="title-sm">Lesson 1.2 · Checking in at the hotel</p>
+                    <p class="text-body-sm font-medium text-light-on-surface-variant" data-design-text-token="body-sm">Practice &amp; Review · 6 Vocabulary Words · 4 Exercises</p>
+                  </div>
+                </div>
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="px-gutter-sm py-gutter-xs rounded-full bg-streak-amber-soft text-streak-amber text-label-sm font-bold" data-design-text-token="label-sm">Draft</span>
+                  <a href="../admin-lesson-builder/AdminLessonBuilder.html" class="px-gutter-sm py-gutter-xs rounded-md bg-light-surface-container-low border border-light-outline-variant text-label-sm font-bold text-brand-purple hover:bg-brand-purple-soft" data-design-text-token="label-sm">Edit</a>
+                  <button type="button" onclick="duplicateLesson(this)" class="px-gutter-sm py-gutter-xs rounded-md bg-light-surface-container-low border border-light-outline-variant text-label-sm font-bold text-light-on-surface" data-design-text-token="label-sm">Duplicate</button>
+                </div>
+              </div>
+
+              <div class="px-gutter-lg py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md hover:bg-light-surface-container-low/40">
+                <div class="flex items-center gap-gutter-md">
+                  <span class="material-symbols-outlined text-light-on-surface-variant">drag_indicator</span>
+                  <div class="w-9 h-9 rounded-md bg-brand-green-soft text-brand-green flex items-center justify-center">
+                    <span class="material-symbols-outlined text-title-sm">emoji_events</span>
+                  </div>
+                  <div>
+                    <p class="text-title-sm font-semibold text-light-on-surface" data-design-text-token="title-sm">Unit 1 Test · Final Mastery Check</p>
+                    <p class="text-body-sm font-medium text-light-on-surface-variant" data-design-text-token="body-sm">Practice &amp; Review · 80% Mastery Required</p>
+                  </div>
+                </div>
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="px-gutter-sm py-gutter-xs rounded-full bg-brand-green-soft text-light-tertiary text-label-sm font-bold" data-design-text-token="label-sm">Published</span>
+                  <a href="../admin-assessment-settings/AdminAssessmentSettings.html" class="px-gutter-sm py-gutter-xs rounded-md bg-light-surface-container-low border border-light-outline-variant text-label-sm font-bold text-brand-purple hover:bg-brand-purple-soft" data-design-text-token="label-sm">Configure</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="px-gutter-lg py-gutter-sm bg-light-surface-container-low border-t border-light-outline-variant flex justify-end">
+              <a href="../admin-lesson-builder/AdminLessonBuilder.html" class="inline-flex items-center gap-gutter-xs text-label-lg font-bold text-brand-purple hover:underline" data-design-text-token="label-lg">
+                <span class="material-symbols-outlined text-title-sm">add</span>
+                Add Lesson to Unit 1
+              </a>
+            </div>
+          </article>
+
+          <!-- Unit 2 Card -->
+          <article class="bg-light-surface-container-lowest rounded-xl border border-light-outline-variant overflow-hidden">
+            <div class="p-gutter-lg bg-light-surface-container-low border-b border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-light-on-surface-variant cursor-grab">drag_indicator</span>
+                <div>
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="px-gutter-sm py-gutter-xs rounded-sm bg-brand-blue-soft text-light-on-secondary-container font-mono text-mono-sm font-bold" data-design-text-token="mono-sm">UNIT 2</span>
+                    <h2 class="text-title-md font-bold text-light-on-surface" data-design-text-token="title-md">Everyday Cafes &amp; Ordering</h2>
+                  </div>
+                  <p class="text-body-sm font-medium text-light-on-surface-variant mt-gutter-xs" data-design-text-token="body-sm">2 Lessons · 2 Published</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-gutter-xs">
+                <button type="button" onclick="moveUnit(this, -1)" class="p-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-high" title="Move Unit Up">
+                  <span class="material-symbols-outlined text-title-sm">arrow_upward</span>
+                </button>
+                <button type="button" onclick="moveUnit(this, 1)" class="p-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-high" title="Move Unit Down">
+                  <span class="material-symbols-outlined text-title-sm">arrow_downward</span>
+                </button>
+                <button type="button" onclick="duplicateUnit(this)" class="px-gutter-sm py-gutter-xs rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-label-sm font-bold text-light-on-surface hover:bg-light-surface-container-high" data-design-text-token="label-sm">Duplicate</button>
+                <button type="button" onclick="archiveItem(this)" class="px-gutter-sm py-gutter-xs rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-label-sm font-bold text-light-error hover:bg-light-error-container" data-design-text-token="label-sm">Archive</button>
+              </div>
+            </div>
+            <div class="divide-y divide-light-outline-variant">
+              <div class="px-gutter-lg py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+                <div class="flex items-center gap-gutter-md">
+                  <span class="material-symbols-outlined text-light-on-surface-variant">drag_indicator</span>
+                  <div class="w-9 h-9 rounded-md bg-brand-purple-soft text-brand-purple flex items-center justify-center">
+                    <span class="material-symbols-outlined text-title-sm">smart_display</span>
+                  </div>
+                  <div>
+                    <p class="text-title-sm font-semibold text-light-on-surface" data-design-text-token="title-sm">Lesson 2.1 · Would you like coffee or tea?</p>
+                    <p class="text-body-sm font-medium text-light-on-surface-variant" data-design-text-token="body-sm">Video Lesson · 7 Vocabulary Words · 5 Exercises</p>
+                  </div>
+                </div>
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="px-gutter-sm py-gutter-xs rounded-full bg-brand-green-soft text-light-tertiary text-label-sm font-bold" data-design-text-token="label-sm">Published</span>
+                  <a href="../admin-lesson-builder/AdminLessonBuilder.html" class="px-gutter-sm py-gutter-xs rounded-md bg-light-surface-container-low border border-light-outline-variant text-label-sm font-bold text-brand-purple hover:bg-brand-purple-soft" data-design-text-token="label-sm">Edit</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    function selectLevel(level, btn) {
+      document.querySelectorAll('.level-tab').forEach(tab => {
+        tab.className = 'level-tab px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface text-label-lg font-bold hover:bg-light-surface-container-low transition-colors';
+      });
+      btn.className = 'level-tab px-gutter-lg py-gutter-sm rounded-full bg-brand-navy text-light-on-primary text-label-lg font-bold transition-colors';
+      const summaryMap = {
+        'A1': 'Showing 2 Units · 5 Lessons in A1 Beginner',
+        'A2': 'Showing 3 Units · 9 Lessons in A2 Elementary',
+        'B1': 'Showing 4 Units · 14 Lessons in B1 Intermediate',
+        'B2': 'Showing 3 Units · 12 Lessons in B2 Upper-Int',
+        'C1': 'Showing 2 Units · 8 Lessons in C1 Advanced'
+      };
+      document.getElementById('level-summary').textContent = summaryMap[level] || '';
+    }
+
+    function moveUnit(btn, dir) {
+      const card = btn.closest('article');
+      const container = document.getElementById('units-container');
+      if (dir === -1 && card.previousElementSibling) {
+        container.insertBefore(card, card.previousElementSibling);
+      } else if (dir === 1 && card.nextElementSibling) {
+        container.insertBefore(card.nextElementSibling, card);
+      }
+    }
+
+    function duplicateUnit(btn) {
+      const card = btn.closest('article');
+      const clone = card.cloneNode(true);
+      const title = clone.querySelector('h2');
+      if (title) title.textContent = title.textContent + ' (Copy)';
+      card.parentNode.insertBefore(clone, card.nextSibling);
+    }
+
+    function duplicateLesson(btn) {
+      const row = btn.closest('div.flex-wrap');
+      const clone = row.cloneNode(true);
+      const title = clone.querySelector('p');
+      if (title) title.textContent = title.textContent + ' (Copy)';
+      row.parentNode.insertBefore(clone, row.nextSibling);
+    }
+
+    function archiveItem(btn) {
+      const card = btn.closest('article');
+      card.classList.add('opacity-60');
+      btn.textContent = 'Archived';
+    }
+
+    function addUnit() {
+      const container = document.getElementById('units-container');
+      const count = container.children.length + 1;
+      const first = container.children[0].cloneNode(true);
+      first.classList.remove('opacity-60');
+      first.querySelector('span.font-mono').textContent = 'UNIT ' + count;
+      first.querySelector('h2').textContent = 'New Curriculum Unit ' + count;
+      container.appendChild(first);
+    }
+  </script>
+
+
+</body></html>
